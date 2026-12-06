@@ -1,0 +1,28 @@
+{
+  "description": "Desktop notifications when Claude finishes a task or needs your input (permission requests, questions, idle prompts).",
+  "hooks": {
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "bash \"${CLAUDE_PLUGIN_ROOT}/bin/notify.sh\"",
+            "timeout": 15
+          }
+        ]
+      }
+    ],
+    "Notification": [
+      {
+        "matcher": "permission_prompt|idle_prompt|elicitation_dialog",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "bash \"${CLAUDE_PLUGIN_ROOT}/bin/notify.sh\"",
+            "timeout": 15
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,18 @@
+{
+    "name": "github-tools",
+    "owner": {
+        "name": "Dzmitry Shchapiorka"
+    },
+    "metadata": {
+        "description": "Tools for GitHub workflow",
+        "pluginRoot": "./plugins"
+    },
+    "plugins": [
+        {
+            "name": "gh-plugin",
+            "source": "./plugins/gh-tools-plugin",
+            "description": "Set of skills related to the gh workflow development, such as commits, prs.",
+            "version": "1.0.0"
+        }
+    ]
+}

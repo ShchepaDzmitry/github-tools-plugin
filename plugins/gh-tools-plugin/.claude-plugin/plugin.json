@@ -1,0 +1,8 @@
+{
+    "name": "gh-plugin",
+    "description": "Set of skills related to the gh workflow development, such as commits, prs.",
+    "version": "1.0.0",
+    "author": {
+        "name": "Dzmitry Shchapiorka"
+    }
+}
